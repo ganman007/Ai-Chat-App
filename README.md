@@ -19,7 +19,6 @@ https://github.com/user-attachments/assets/8fdbb054-8acd-4294-940b-92287c9001ad
 - 🎨 Clean dark theme UI
 - 📱 Responsive design
 - ⚡ Fast async API calls
-- 🧠 AI knows who trained it — **Ganesh finetuned me!**
 
 ---
 
