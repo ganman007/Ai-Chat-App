@@ -1,16 +1,131 @@
-# React + Vite
+# 🤖 AI Chat App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A ChatGPT/Gemini-style AI chatbot powered by my own fine-tuned **Qwen3 4B** language model, built with **React.js** and **HuggingFace API**.
 
-Currently, two official plugins are available:
+> ⚠️ **Note:** This project is in early stage and actively being developed!
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🎬 Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+https://github.com/user-attachments/assets/8fdbb054-8acd-4294-940b-92287c9001ad
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+
+- 💬 Real-time AI chat interface
+- 🤖 Powered by my own fine-tuned **Qwen3 4B** model
+- 🎨 Clean dark theme UI
+- 📱 Responsive design
+- ⚡ Fast async API calls
+- 🧠 AI knows who trained it — **Ganesh finetuned me!**
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Usage |
+|-----------|-------|
+| React.js | Frontend UI |
+| CSS | Styling & Dark Theme |
+| HuggingFace API | AI Model Inference |
+| Qwen3 4B (Fine-tuned) | AI Brain |
+| Vite | Build Tool |
+
+---
+
+## 🤖 About the Model
+
+This app uses my own fine-tuned version of **Qwen3 4B** model:
+
+- **Base Model:** Qwen3 4B by Alibaba
+- **Fine-tuned by:** Ganesh RV
+- **Training Tool:** Unsloth
+- **Hosted on:** HuggingFace
+- **Model Link:** [10Aizen01/ganesh-qwen3-4b](https://huggingface.co/10Aizen01/ganesh-qwen3-4b)
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js installed
+- HuggingFace account & API token
+
+### Installation
+
+**1. Clone the repository:**
+```bash
+git clone https://github.com/ganman007/Ai-Chat-App.git
+cd Ai-Chat-App
+```
+
+**2. Install dependencies:**
+```bash
+npm install
+```
+
+**3. Add your HuggingFace API token:**
+
+Open `src/Homepage.jsx` and replace:
+```js
+'Authorization': 'Bearer YOUR_HF_TOKEN_HERE'
+```
+with your actual token from 👉 [huggingface.co/settings/tokens](https://huggingface.co/settings/tokens)
+
+**4. Run the app:**
+```bash
+npm run dev
+```
+
+**5. Open in browser:**
+```
+http://localhost:5173
+```
+
+---
+
+## 📁 Project Structure
+
+```
+AI-Chat-App/
+├── src/
+│   ├── Homepage.jsx    # Main chat component
+│   ├── Homepage.css    # Styling
+│   ├── App.jsx         # Root component
+│   └── main.jsx        # Entry point
+├── public/
+├── package.json
+└── README.md
+```
+
+---
+
+## 🔮 Upcoming Features
+
+- [ ] Python Flask backend for secure API calls
+- [ ] Chat history saving
+- [ ] Loading spinner while AI thinks
+- [ ] Mobile responsive improvements
+- [ ] Multiple AI model support
+- [ ] User authentication
+
+---
+
+## 👨‍💻 Developer
+
+**Ganesh RV**
+- 🐙 GitHub: [@ganman007](https://github.com/ganman007)
+- 🤗 HuggingFace: [10Aizen01](https://huggingface.co/10Aizen01)
+- 💼 LinkedIn: [ganesh-rv](https://www.linkedin.com/in/ganesh-rv-8491a6313/)
+
+---
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+---
+
+⭐ **If you like this project, give it a star!** ⭐
