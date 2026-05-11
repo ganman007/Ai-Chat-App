@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Intel+One+Mono:ital,wght@0,300..700;1,300..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+#Input{
+    font-family: 'Montserrat',monospace;
+    padding: 15px 25px;
+    width: 60%;
+    border: none;
+    border-radius: 20px;
+    text-align: left;
+    margin-right: 5%;
+    background-color: hsla(0, 0%, 0%, 0.855);
+    outline: none;
+    color: white;
+    font-weight: bold;   
+    flex: 1;
+    background: transparent;
+}
+#button{
+    font-family: 'Montserrat',monospace;
+    padding: 12px 25px;
+    border: none;
+    background-color: rgb(204, 101, 42);
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+}
+#Input::placeholder{
+    color: rgba(255, 255, 255, 0.284);
+}
+.integration{
+    display: flex;
+    align-items: center;
+    background-color: hsla(0, 0%, 0%, 0.855);
+    border-radius: 25px;
+    padding: 5px 15px;
+    box-shadow: 10px 10px 10px black;
+    width: 70%;
+    margin: 0 auto;
+    margin-top: 75vh;
+    border: solid 0.1px rgb(103, 103, 103);
+    position: fixed;
+    left: 40px;
+    right: 40px;
+    top:40px;
+    bottom: 40px;
+}
+#add{
+    font-size: 1.5em;
+    background: transparent;
+    border: none;
+    color: white;
+    font-family: 'Montserrat',monospace;
+    font-weight: normal;
+    cursor: pointer;
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s;
+}
+#add:hover{
+    color: rgb(204, 101, 42);
+    transform: scale(1,1);
+}
+#head{
+    position: fixed;
+    right: 0px;
+    left: 0px;
+    padding: 0;
+    margin: 0;
+    font-family: 'Montserrat',monospace;
+    text-align: center;
+    color: white;
+    font-family: 'Montserrat',monospace;
+    padding-bottom: 1.9vh;
+    padding-top: 2.1vh;
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    z-index: 10;
+}
+hr{
+    opacity: 30%;
+    margin: 0;
+    padding: 0;
+}
+.chatbox{
+    font-family: 'Montserrat',monospace;
+    font-size: 1rem;
+    color: white;
+    margin-left: 20vh;
+    margin-right: 20vh;
+    margin-top: 60px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 15px;
+    padding-right: 15px;
+    overflow: break-word;
+    word-break: break-word;
+    overflow-y: auto;
+    max-height: 70vh;
+    padding: 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.user-bubble{
+    background-color: hsla(0, 0%, 23%, 0.766);
+    padding: 5px 15px;
+    padding-right: 50px;
+    border-radius: 15px;
+    align-self: flex-start;
+    max-width: 70%;
+}
+.ai-bubble{
+    background: none;
+    color: white;
+    padding: 5px;
+    align-self: flex-start;
+    font-family: 'Montserrat',monospace;
+}
+.chatbox::-webkit-scrollbar{
+    display: none;
+}
